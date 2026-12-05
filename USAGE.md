@@ -28,4 +28,4 @@
 83ea9c3f8f14e4be6c765e2ab48ea7f3aa4fd22e910cc3953a2191cd62c24f3c
 ```
 
-1.4.2 EXE 大小为 242899684 字节。校验不一致时请重新下载。
+请使用所下载版本Release随附的SHA256SUMS.txt校验EXE。校验不一致时请重新下载。
