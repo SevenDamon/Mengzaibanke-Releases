@@ -1,7 +1,8 @@
 # 第三方许可与声明
 
-以下文件从 1.4.2 发行包及其随附资源中提取，保留原文；不包含本软件的开发源码。第三方代码、组件及素材按各自许可证或授权条款执行，本软件的使用说明不限制第三方许可证已授予用户的权利。
+以下声明沿用 1.4.2 发行包及其随附资源的许可文件，1.4.5 新增班级神树使用的 Three.js 许可。保留原文；不包含本软件的开发源码。第三方代码、组件及素材按各自许可证或授权条款执行，本软件的使用说明不限制第三方许可证已授予用户的权利。
 
+- [班级神树 · Three.js](third-party/THREE-LICENSE.txt)
 - [LICENSE.electron.txt](third-party/LICENSE.electron.txt)
 - [LICENSES.chromium.html](third-party/LICENSES.chromium.html)
 - [离线唤醒：THIRD_PARTY_NOTICES.md](third-party/THIRD_PARTY_NOTICES.md)
